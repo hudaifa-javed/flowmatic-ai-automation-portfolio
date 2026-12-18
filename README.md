@@ -168,3 +168,30 @@ n8n, Gemini API, Google Sheets, WhatsApp Cloud API, Gmail
 4. Ticket details (customer name, email, message, category, priority) are saved to Google Sheets
 
 **Result:** Instant, consistent ticket triage — no more manual sorting, urgent issues get flagged automatically.
+
+## Project 8: Etsy Seller Co-pilot
+
+Two n8n workflows that save an Etsy seller hours of repetitive writing: one creates listing content, the other drafts safe replies to buyer messages. Built around a demo shop (NameCraft Studio, personalized jewelry).
+
+**The problem:** Etsy sellers spend hours writing titles, tags and descriptions, then answer the same buyer questions again and again. Rushed replies can also make promises the shop never intended to keep.
+
+### How it works
+
+**1. Listing Pack Generator**
+The seller fills a short form (product, details, target buyer). AI writes an SEO-friendly title, 13 tags and a full description, and saves it to a Google Sheet as a draft.
+
+**2. Buyer Reply Drafter**
+A buyer message comes in and AI sorts it by topic. Routine questions get a polite draft written only from the seller's own policy sheet. Refunds, complaints, tracking requests and anything unclear are flagged for the owner instead of being answered by AI.
+
+### Key features
+- Title, 13 tags and description from a single form submission
+- Replies use only the seller's own policies, so no invented promises
+- Risky messages are flagged for the owner, never answered by AI
+- Drafts only: nothing is sent automatically, and everything is logged in one Google Sheet
+
+**Tools:** n8n, Gemini, Google Sheets
+
+![Listing Pack Generator workflow](images/etsy-listing-workflow.png)
+![Listing pack output](images/etsy-listing-pack.png)
+![Buyer Reply Drafter workflow](images/etsy-reply-workflow.png)
+![Buyer replies sheet](images/etsy-buyer-replies.png)
