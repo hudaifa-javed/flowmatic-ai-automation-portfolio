@@ -191,7 +191,10 @@ A buyer message comes in and AI sorts it by topic. Routine questions get a polit
 
 **Tools:** n8n, Gemini, Google Sheets
 
-![Listing Pack Generator workflow](images/etsy-listing-workflow.png)
-![Listing pack output](images/etsy-listing-pack.png)
-![Buyer Reply Drafter workflow](images/etsy-reply-workflow.png)
-![Buyer replies sheet](images/etsy-buyer-replies.png)
+![Listing Pack Generator workflow](etsy-listing-workflow.png)
+
+![Listing pack output](etsy-listing-pack.png)
+
+![Buyer Reply Drafter workflow](etsy-reply-workflow.png)
+
+![Buyer replies sheet](etsy-buyer-replies.png)
